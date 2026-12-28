@@ -1,0 +1,7 @@
+{
+  "ENV": "staging",
+  "API_URL": "https://httpbin.org",
+  "WEATHER_API_URL": "https://api.open-meteo.com/v1",
+  "SYNC_INTERVAL_SEC": 30,
+  "MAX_SYNC_RETRIES": 4
+}
